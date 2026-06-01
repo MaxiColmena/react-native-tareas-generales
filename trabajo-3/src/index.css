@@ -1,0 +1,20 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Nunito', 'Segoe UI', sans-serif;
+  background: linear-gradient(160deg, #fdf6f4 0%, #f5e6ea 45%, #efe0e8 100%);
+  color: #4a3f44;
+  min-height: 100vh;
+}
+
+code {
+  font-family: 'Consolas', 'Courier New', monospace;
+  font-size: 0.85em;
+  background: rgba(183, 110, 121, 0.12);
+  padding: 2px 6px;
+  border-radius: 4px;
+}
